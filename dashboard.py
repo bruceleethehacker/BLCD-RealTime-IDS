@@ -83,4 +83,4 @@ if st.button("Refresh Log"):
 
 st.markdown("---")
 st.markdown("Made  by BRUCE LEE CYBER DEFENCE  — Demo SOC")
-st.caption("RealTime-IDS • Live Monitoring • Ismail Cyber Defense")
+st.caption("RealTime-IDS • Live Monitoring • Bruce Lee Cyber Defense")
